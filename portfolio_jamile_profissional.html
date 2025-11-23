@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio • Jamile Marques Lima</title>
+    <style>
+        :root {
+            --bg: #000000;
+            --card: #111111;
+            --text: #ffffff;
+            --accent: #ff4da6;
+        }
+        body {
+            font-family: "Inter", Arial, sans-serif;
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+        }
+        header {
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header img {
+            width: 190px;
+            height: 190px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent);
+            box-shadow: 0 0 15px rgba(255,77,166,0.4);
+        }
+        header h1 {
+            margin-top: 20px;
+            font-size: 2.6rem;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .cards {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+            display: grid;
+            gap: 25px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+        .card {
+            background: var(--card);
+            padding: 40px;
+            border-radius: 18px;
+            border: 1px solid #222;
+            box-shadow: 0 0 10px rgba(255,77,166,0.1);
+        }
+        h2 {
+            color: var(--accent);
+            font-size: 1.7rem;
+            margin-bottom: 15px;
+        }
+        a {
+            color: var(--accent);
+            font-weight: bold;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            opacity: 0.7;
+        }
+        .progress {
+            background: #222;
+            border-radius: 10px;
+            height: 12px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+        .progress-bar {
+            height: 100%;
+            background: var(--accent);
+        }
+        .timeline-item {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="Jamile.jpeg" alt="Foto de Jamile" />
+    <h1>Jamile Marques Lima</h1>
+    <p>Desenvolvedora em formação • DevOps • Back-End</p>
+</header>
+
+<section class="cards">
+
+    <div class="card">
+        <h2>Minha Motivação</h2>
+        <p>Minha motivação é crescer na tecnologia entregando valor real para as pessoas. Busco me tornar uma profissional referência pela minha dedicação, curiosidade e capacidade de transformar ideias em soluções que fazem diferença.</p>
+    </div>
+
+    <div class="card">
+        <h2>Como eu trabalho</h2>
+        <p>Sou organizada, dedicada e gosto de trabalhar com clareza. Atualmente apoio a área de Gestão de Projetos e Engenharia na Vivo, atuando próxima de squads técnicos, documentação, priorização de demandas e práticas DevOps.</p>
+    </div>
+
+    <div class="card">
+        <h2>Habilidades</h2>
+        <p>Gestão de Projetos, Metodologias Ágeis, CI/CD, GitHub/GitLab, Docker, Documentação Técnica.</p>
+    </div>
+
+    <div class="card">
+        <h2>Skills</h2>
+        <p>Java</p>
+        <div class="progress"><div class="progress-bar" style="width: 60%"></div></div>
+        <p>Git/GitHub</p>
+        <div class="progress"><div class="progress-bar" style="width: 95%"></div></div>
+        <p>Docker</p>
+        <div class="progress"><div class="progress-bar" style="width: 55%"></div></div>
+        <p>CI/CD</p>
+        <div class="progress"><div class="progress-bar" style="width: 50%"></div></div>
+    </div>
+
+    <div class="card">
+        <h2>Projetos</h2>
+        <p>Alguns dos meus projetos iniciais estão disponíveis no meu GitHub. Fique à vontade para explorar! Estou sempre atualizando, quando tenho tempo!</p>
+        <p><a href="https://github.com/JamileM" target="_blank">➡ Ver projetos no GitHub</a></p>
+    </div>
+
+    <div class="card">
+        <h2>Linha do Tempo na tecnologia</h2>
+        <div class="timeline-item"><strong>2025 — Vivo Telefônica</strong><br>DevOps</div>
+        <div class="timeline-item"><strong>2025 — Faculdade SENAC</strong><br>Iniciei o Curso de Análise Desenvolvimento de Sistemas</div>
+    </div>
+
+    <div class="card">
+        <h2>Mini Blog Técnico</h2>
+        <p>Durante o primeiro semestre no SENAC, aprendi lógica, algoritmos, Python, C#, redes, infraestrutura, administração e tecnologia & sociedade. No Projeto Integrador, desenvolvi soluções reais em equipe.</p>
+    </div>
+
+    <div class="card">
+        <h2>Contatos</h2>
+        <p>Email: <a href="mailto:jamilemarquesmel@hotmail.com">jamilemarquesmel@hotmail.com</a></p>
+        <p>WhatsApp: <a href="https://wa.me/5511970594489" target="_blank">(11) 97059-4489</a></p>
+    </div>
+
+    <div class="card">
+        <h2>Links</h2>
+        <p><a href="https://www.linkedin.com/in/jamile-m/" target="_blank">LinkedIn</a></p>
+        <p><a href="https://github.com/JamileM" target="_blank">GitHub</a></p>
+        <p><a href="https://www.instagram.com/__jmarquees/" target="_blank">Instagram</a></p>
+        <p><a href="https://www.linkedin.com/in/jamile-m-/details/certifications/" target="_blank">Certificações</a></p>
+    </div>
+
+</section>
+
+<footer>
+     Obrigada por visitar meu portfólio!🩷
+</footer>
+
+</body>
+</html>
